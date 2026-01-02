@@ -1,0 +1,12 @@
+# MINIMAL REQUIREMENTS - Very Small Size
+# Removed: easyocr, paddleocr, opencv-python (huge libraries)
+
+# Essential only
+pyautogui==0.9.54
+keyboard==0.13.5
+requests>=2.32.3
+Pillow>=10.0.0
+pytesseract>=0.3.10
+mss>=9.0.1
+python-dotenv>=1.0.0
+

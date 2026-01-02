@@ -1,0 +1,46 @@
+node_modules/
+dist/
+dist-react/
+*.log
+.DS_Store
+*.local
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.spec
+*.pkg
+
+# Logs
+*.log
+logs/
+

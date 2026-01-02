@@ -1,0 +1,9 @@
+{
+  "api_key": "your-api-key-here",
+  "api_provider": "openai",
+  "hotkey": "ctrl+shift+q",
+  "kill_switch": "ctrl+shift+k",
+  "opacity": 0.95,
+  "font_size": 11
+}
+
